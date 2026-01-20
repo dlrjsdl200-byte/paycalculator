@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="192" height="192" rx="32" fill="url(#bgGradient)"/>
+  <!-- Calculator icon -->
+  <rect x="44" y="36" width="104" height="120" rx="12" fill="white"/>
+  <!-- Display -->
+  <rect x="56" y="48" width="80" height="28" rx="6" fill="#e0e7ff"/>
+  <!-- Won symbol -->
+  <text x="96" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#3b82f6">&#8361;</text>
+  <!-- Buttons row 1 -->
+  <rect x="56" y="88" width="18" height="18" rx="4" fill="#dbeafe"/>
+  <rect x="80" y="88" width="18" height="18" rx="4" fill="#dbeafe"/>
+  <rect x="104" y="88" width="18" height="18" rx="4" fill="#dbeafe"/>
+  <!-- Buttons row 2 -->
+  <rect x="56" y="112" width="18" height="18" rx="4" fill="#dbeafe"/>
+  <rect x="80" y="112" width="18" height="18" rx="4" fill="#dbeafe"/>
+  <rect x="104" y="112" width="18" height="18" rx="4" fill="#93c5fd"/>
+  <!-- Buttons row 3 -->
+  <rect x="56" y="136" width="42" height="18" rx="4" fill="#dbeafe"/>
+  <rect x="104" y="136" width="18" height="18" rx="4" fill="#3b82f6"/>
+</svg>
